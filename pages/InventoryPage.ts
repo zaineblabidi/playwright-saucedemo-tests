@@ -12,7 +12,7 @@ export class InventoryPage {
     this.inventoryItems = page.locator('.inventory_item');
     this.cartIcon = page.locator('.shopping_cart_link');
     this.cartBadge = page.locator('.shopping_cart_badge');
-    this.sortDropdown = page.locator('#product_sort_container');
+    this.sortDropdown = page.locator('[data-test="product-sort-container"]');
   }
 
   async addItemToCartByName(name: string) {
